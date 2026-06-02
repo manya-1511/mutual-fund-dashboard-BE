@@ -1,0 +1,13 @@
+.git
+__pycache__/
+*.pyc
+.env
+venv/
+.venv/
+.cache/
+models/
+data/
+datasets/
+*.pt
+*.bin
+node_modules/
