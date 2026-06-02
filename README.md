@@ -2,7 +2,7 @@
 
 AI-driven mutual fund recommendation system using AMFI data, ML-based scoring, RAG explanations, and sentiment analysis.
 
-## Stack
+## Tech Stack
 
 - **FastAPI** — async REST API
 - **AMFI + mfapi.in** — live NAV data
@@ -30,6 +30,14 @@ pip install -r requirements.txt
 cp .env.example .env
 # Edit .env and set OPENAI_API_KEY (required)
 # NEWS_API_KEY is optional — sentiment returns neutral if not set
+# AMFI Data URLs (no auth required - public data)
+AMFI_NAV_URL=https://www.amfiindia.com/spages/NAVAll.txt
+AMFI_SCHEME_MASTER_URL=https://www.amfiindia.com/spages/NAVAll.txt
+
+# Application Settings
+DATA_REFRESH_HOURS=24
+VECTOR_STORE_PATH=./data/vector_store
+AMFI_CACHE_PATH=./data/amfi_cache
 ```
 
 ### 3. Run the API
